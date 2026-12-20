@@ -1,7 +1,7 @@
 {
-    "versionCode":  94,
-    "versionName":  "1.6.59",
-    "apkUrl":  "https://raw.githubusercontent.com/narmercloud-droid/concordia-updates/main/apk/app-production-release.apk?v=94",
-    "checksum":  "fd322ca4c5441d15380f504b14f544f84c78cb324db6ef45ff7c8edfa6188a52",
-    "publishedAt":  "2026-12-18T21:54:08Z"
+    "versionCode":  95,
+    "versionName":  "1.6.60",
+    "apkUrl":  "https://raw.githubusercontent.com/narmercloud-droid/concordia-updates/main/apk/app-production-release.apk?v=95",
+    "checksum":  "389ae6c04a6da8ec1cc04b82ba24cde326b7e705aa3d02203d6a19ce0bc9ebe2",
+    "publishedAt":  "2026-12-20T13:07:12Z"
 }
